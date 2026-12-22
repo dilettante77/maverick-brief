@@ -111,6 +111,16 @@ a { color: var(--accent-ink); }
 }
 .cal span { color: var(--axis); }
 .cal .pad { background: none; }
+/* The fold. Styled like the archive's own summary above it so the two
+   disclosures read as the same control, not two different ones. */
+.older > summary {
+  font-size: 12px; color: var(--ink-2); cursor: pointer; list-style: none;
+  padding: 4px 0 8px;
+}
+.older > summary::-webkit-details-marker { display: none; }
+.older > summary::before { content: "+ "; font-weight: 600; }
+.older[open] > summary::before { content: "\2212 "; }
+.older > summary:hover { color: var(--accent-ink); }
 
 main { padding: 28px 40px 48px; max-width: 1180px; width: 100%; }
 .masthead .top { display: flex; justify-content: space-between; align-items: center; }
