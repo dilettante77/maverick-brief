@@ -97,3 +97,27 @@
   var arch = document.querySelector(".archive");
   if (arch && window.matchMedia("(max-width: 900px)").matches) arch.open = false;
 })();
+
+/**
+ * Tells the counter Worker that a brief page was opened, so the root homepage
+ * can show visits and when this site was last read.
+ *
+ * The Worker is shared with the two notes sites, which is why its hostname
+ * says book-notes: it was written for those and grew a /hit endpoint for all
+ * three. It stores no address, only a salted digest, so a reader counts once
+ * a day.
+ *
+ * Fire-and-forget. The answer is ignored and every failure swallowed, because
+ * a counter must never be why a page misbehaves.
+ */
+(function () {
+  var API = "https://book-notes-reactions.dilettante77.workers.dev";
+  try {
+    fetch(API + "/hit", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ site: "maverick-brief" }),
+      keepalive: true,
+    }).catch(function () {});
+  } catch (e) {}
+})();
