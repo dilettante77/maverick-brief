@@ -232,22 +232,6 @@ main.home { max-width: 860px; margin: 0 auto; }
 .home-list a:hover { background: var(--wash); }
 .home-list time { font-weight: 600; font-variant-numeric: tabular-nums; color: var(--ink-2); }
 .home-list .tag { margin-left: 82px; }
-
-/* The hub of sites on the root homepage: one card per site, all three links,
-   the brief included, because this page is the root and not any one site.
-   auto-fit means it collapses to one column on a narrow screen without a
-   media query. */
-.sites { margin-top: 30px; }
-.site-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; }
-.site-card {
-  display: flex; flex-direction: column; gap: 4px;
-  background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
-  padding: 14px 16px; color: var(--ink); text-decoration: none;
-}
-.site-card:hover { border-color: var(--accent-ink); background: var(--wash); }
-.site-card strong { font-size: 16px; line-height: 1.3; }
-.site-card span { color: var(--ink-2); font-size: 14px; }
-
 footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 13px; }
 
 @media (max-width: 900px) {
