@@ -219,6 +219,20 @@ details.data td, details.data th { padding: 3px 6px; }
 .tooltip .tt-row strong { font-variant-numeric: tabular-nums; }
 .tooltip .tt-row span { color: var(--ink-2); }
 
+/* Root homepage */
+main.home { max-width: 860px; margin: 0 auto; }
+.card.latest { display: block; text-decoration: none; color: var(--ink); margin: 8px 0 8px; padding: 22px 24px; }
+.card.latest:hover { border-color: var(--accent-ink); }
+.card.latest strong { display: block; font-size: 20px; line-height: 1.35; margin: 6px 0 12px; }
+.card.latest .cta { color: var(--accent-ink); font-weight: 600; font-size: 15px; }
+.home h3 { margin: 26px 0 6px; font-size: 14px; color: var(--ink-2); text-transform: uppercase; letter-spacing: .05em; }
+.home-list { list-style: none; margin: 0; padding: 0; }
+.home-list li { border-bottom: 1px solid var(--grid); }
+.home-list a { display: grid; grid-template-columns: 70px minmax(0, 1fr); gap: 12px; padding: 10px 6px; color: var(--ink); text-decoration: none; border-radius: 6px; }
+.home-list a:hover { background: var(--wash); }
+.home-list time { font-weight: 600; font-variant-numeric: tabular-nums; color: var(--ink-2); }
+.home-list .tag { margin-left: 82px; }
+
 footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 13px; }
 
 @media (max-width: 900px) {
